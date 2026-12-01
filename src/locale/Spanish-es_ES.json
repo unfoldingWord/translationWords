@@ -291,6 +291,8 @@
     "get_models": "Get AI Models",
     "get_models_tooltip": "Get the list of AI models from the configured AI server",
     "getting_models": "Getting AI Models...",
+    "reset_ai_defaults": "Reset to Defaults",
+    "reset_ai_defaults_tooltip": "Reset the AI settings to their defaults, except for the AI server URL and AI API token. Click Save to keep the changes.",
     "cancel": "Cancel",
     "save": "Save",
     "fetching": "Fetch in process...",
